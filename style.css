@@ -11,3 +11,4 @@ h1{font-size:clamp(45px,5.7vw,86px)}
 select{font:inherit;background:#303f43;color:white;border:1px solid #718276;padding:5px}
 #start{margin-top:12px}#zone{display:block;margin-top:6px;color:#cedc99}#stance{display:block;color:#f2c38e}
 @media(max-width:650px){main{padding:9px 13px}h1{font-size:40px}#options{gap:6px}small{margin-top:5px}header span{font-size:9px}}
+#tokens{display:block;margin-top:5px;color:#f1c47b}
